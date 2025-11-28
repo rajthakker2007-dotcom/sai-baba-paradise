@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Sai Baba Paradise</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-page="login">
+    <header class="main-header">
+        <div class="logo-area">
+            <h1 class="site-title">Sai Baba Paradise</h1>
+            <p class="site-tagline">Customer Login</p>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="app.html">Shop</a>
+            <a href="cart.html">Cart <span id="cart-count">0</span></a>
+            <a href="reviews.html">Reviews</a>
+            <a href="login.html" class="active">Login</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2 class="section-title">Login / Sign Up</h2>
+        <form class="form-card" id="login-form">
+            <div class="form-row">
+                <label for="login-email">Email</label>
+                <input id="login-email" type="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-row">
+                <label for="login-password">Password</label>
+                <input id="login-password" type="password" required placeholder="Enter password">
+            </div>
+            <button type="submit" class="btn primary-btn">Login</button>
+        </form>
+        <p class="small-text">
+            Note: This is a demo front-end only. No real account is created.
+        </p>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Sai Baba Paradise. Login page.</p>
+    </footer>
+</body>
+</html>

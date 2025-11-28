@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop Perfumes - Sai Baba Paradise</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-page="shop">
+    <header class="main-header">
+        <div class="logo-area">
+            <h1 class="site-title">Sai Baba Paradise</h1>
+            <p class="site-tagline">Shop Imported Perfumes</p>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="app.html" class="active">Shop</a>
+            <a href="cart.html">Cart <span id="cart-count">0</span></a>
+            <a href="reviews.html">Reviews</a>
+            <a href="login.html">Login</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2 class="section-title">All Perfumes</h2>
+
+        <div class="filter-bar">
+            <div class="filter-group">
+                <label for="filter-type">Type:</label>
+                <select id="filter-type">
+                    <option value="all">All</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="unisex">Unisex</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="filter-brand">Brand:</label>
+                <select id="filter-brand">
+                    <option value="all">All</option>
+                    <option value="Dior">Dior</option>
+                    <option value="Chanel">Chanel</option>
+                    <option value="Gucci">Gucci</option>
+                    <option value="Versace">Versace</option>
+                </select>
+            </div>
+            <button class="btn secondary-btn" id="filter-btn">Apply Filter</button>
+        </div>
+
+        <div class="product-grid" id="shop-products">
+            <!-- JS will generate cards -->
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Sai Baba Paradise. Shop imported perfumes online.</p>
+    </footer>
+</body>
+</html>

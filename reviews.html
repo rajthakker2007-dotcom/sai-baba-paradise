@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Reviews - Sai Baba Paradise</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-page="reviews">
+    <header class="main-header">
+        <div class="logo-area">
+            <h1 class="site-title">Sai Baba Paradise</h1>
+            <p class="site-tagline">Customer Reviews</p>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="app.html">Shop</a>
+            <a href="cart.html">Cart <span id="cart-count">0</span></a>
+            <a href="reviews.html" class="active">Reviews</a>
+            <a href="login.html">Login</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="review-grid" id="review-list">
+            <div class="review-card">
+                <h3>Priya</h3>
+                <p>"Loved the Dior Sauvage! Fast delivery and amazing smell."</p>
+                <p class="rating">Rating: ★★★★★</p>
+            </div>
+            <div class="review-card">
+                <h3>Rahul</h3>
+                <p>"Original products and nice packing. Will order again."</p>
+                <p class="rating">Rating: ★★★★☆</p>
+            </div>
+            <div class="review-card">
+                <h3>Anushka</h3>
+                <p>"Good collection of imported perfumes. Staff is friendly."</p>
+                <p class="rating">Rating: ★★★★★</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light">
+        <h2 class="section-title">Add Your Review</h2>
+        <form class="form-card" id="review-form">
+            <div class="form-row">
+                <label for="review-name">Name</label>
+                <input id="review-name" type="text" required>
+            </div>
+            <div class="form-row">
+                <label for="review-text">Your Review</label>
+                <textarea id="review-text" rows="3" required></textarea>
+            </div>
+            <div class="form-row">
+                <label for="review-rating">Rating</label>
+                <select id="review-rating" required>
+                    <option value="">Select</option>
+                    <option value="5">5 - Excellent</option>
+                    <option value="4">4 - Very Good</option>
+                    <option value="3">3 - Average</option>
+                    <option value="2">2 - Poor</option>
+                    <option value="1">1 - Very Bad</option>
+                </select>
+            </div>
+            <button type="submit" class="btn primary-btn">Submit Review</button>
+        </form>
+        <p class="small-text">
+            In this demo, reviews are shown using JavaScript temporarily (not saved in database).
+        </p>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Sai Baba Paradise. Reviews page.</p>
+    </footer>
+</body>
+</html>

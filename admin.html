@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel - Sai Baba Paradise</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-page="admin">
+    <header class="main-header">
+        <div class="logo-area">
+            <h1 class="site-title">Sai Baba Paradise</h1>
+            <p class="site-tagline">Admin Panel</p>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="app.html">Shop</a>
+            <a href="cart.html">Cart <span id="cart-count">0</span></a>
+            <a href="reviews.html">Reviews</a>
+            <a href="login.html">Login</a>
+            <a href="admin.html" class="active">Admin</a>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2 class="section-title">Add New Perfume (Demo)</h2>
+        <form class="form-card" id="admin-form">
+            <div class="form-row">
+                <label for="admin-name">Perfume Name</label>
+                <input id="admin-name" type="text" required>
+            </div>
+            <div class="form-row">
+                <label for="admin-brand">Brand</label>
+                <input id="admin-brand" type="text" required>
+            </div>
+            <div class="form-row">
+                <label for="admin-price">Price (₹)</label>
+                <input id="admin-price" type="number" required>
+            </div>
+            <button type="submit" class="btn primary-btn">Add Perfume</button>
+        </form>
+        <p class="small-text">
+            This admin page is only a front-end mock. Data is logged using JavaScript.
+        </p>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Sai Baba Paradise. Admin page.</p>
+    </footer>
+</body>
+</html>
